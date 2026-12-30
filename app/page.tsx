@@ -143,7 +143,7 @@ export default function Home() {
     Let's discuss how Northstar Revenue can support
     your hotel's booking enquiry management.
   </p>
- <a className="button" href="https://mail.google.com/mail/?view=cm&fs=1&to=northstar.revenue.team@gmail.com" target="_blank" rel="noopener noreferrer">
+ <a className="button" href="mailto:northstar.revenue.team@gmail.com">
     Contact Northstar →
   </a>
 </section>
