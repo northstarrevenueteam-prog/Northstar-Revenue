@@ -128,3 +128,21 @@ button {
     opacity: 1;
   }
 }
+
+/* NORTHSTAR PREMIUM BUTTON EFFECTS */
+
+a.button,
+button {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+a.button:hover,
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+}
+
+a.button:active,
+button:active {
+  transform: translateY(-1px);
+}
