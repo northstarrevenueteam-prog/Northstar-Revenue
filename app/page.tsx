@@ -1,8 +1,25 @@
 "use client";
+import { useState, useEffect } from "react";
 
 export default function Home() {
-  return (
+  const [showIntro, setShowIntro] = useState(true);
+
+useEffect(() => {
+  const timer = setTimeout(() => setShowIntro(false), 6000);
+  return () => clearTimeout(timer);
+}, []);
+
+ 
+return (
     <main className="site">
+      {showIntro && (
+  <div className="introScreen">
+    <div className="introStar">✦</div>
+    <h1>NORTHSTAR</h1>
+    <p>REVENUE</p>
+    <span>BOOKING OPERATIONS & REVENUE SUPPORT</span>
+  </div>
+)}
       <header className="nav">
         <div className="brand">
           <span className="star">✦</span>
