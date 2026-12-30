@@ -64,4 +64,67 @@ button {
   }
 }
 
+/* NORTHSTAR CINEMATIC HERO ANIMATION */
 
+.hero {
+  position: relative;
+  overflow: hidden;
+}
+
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 420px;
+  height: 420px;
+  top: -160px;
+  right: -100px;
+  background: radial-gradient(
+    circle,
+    rgba(80, 140, 255, 0.16),
+    transparent 70%
+  );
+  filter: blur(25px);
+  pointer-events: none;
+  animation: heroGlow 4s ease-in-out infinite alternate;
+}
+
+.heroTitle {
+  opacity: 0;
+  animation: heroReveal 1.2s ease-out 0.2s forwards;
+}
+
+.heroIntro {
+  opacity: 0;
+  animation: heroReveal 1.2s ease-out 0.8s forwards;
+}
+
+@keyframes heroReveal {
+  from {
+    opacity: 0;
+    transform: translateY(35px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroGlow {
+  from {
+    transform: scale(0.85);
+    opacity: 0.5;
+  }
+  to {
+    transform: scale(1.15);
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .heroTitle,
+  .heroIntro,
+  .hero::before {
+    animation: none !important;
+    opacity: 1;
+  }
+}

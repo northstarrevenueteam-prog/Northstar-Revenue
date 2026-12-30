@@ -23,12 +23,13 @@ export default function Home() {
             HOTEL BOOKING OPERATIONS
           </div>
 
-          <h1>
+          <h1 className="heroTitle">
+
             Turn more enquiries into{" "}
             <span>bookings.</span>
           </h1>
 
-          <p className="intro">
+          <p className="intro heroIntro">
             We help hotels organise booking enquiries,
             manage follow-ups and recover missed
             booking opportunities.
