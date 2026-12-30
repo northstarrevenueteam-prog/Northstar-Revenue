@@ -12,12 +12,37 @@ useEffect(() => {
  
 return (
     <main className="site">
-      {showIntro && (
+     {showIntro && (
   <div className="introScreen">
     <div className="introStar">✦</div>
-    <h1>NORTHSTAR</h1>
-    <p>REVENUE</p>
-    <span>BOOKING OPERATIONS & REVENUE SUPPORT</span>
+
+    <div style={{
+      fontSize: "42px",
+      fontWeight: "bold",
+      letterSpacing: "9px",
+      margin: "15px 0 0",
+      color: "#d8bd82"
+    }}>
+      NORTHSTAR
+    </div>
+
+    <div style={{
+      fontSize: "20px",
+      letterSpacing: "8px",
+      margin: "8px 0",
+      color: "#d8bd82"
+    }}>
+      REVENUE
+    </div>
+
+    <div style={{
+      fontSize: "11px",
+      letterSpacing: "3px",
+      marginTop: "20px",
+      color: "white"
+    }}>
+      BOOKING OPERATIONS & REVENUE SUPPORT
+    </div>
   </div>
 )}
       <header className="nav">
